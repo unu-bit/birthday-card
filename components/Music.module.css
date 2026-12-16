@@ -1,0 +1,9 @@
+.button {
+  position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 41;
+  display: grid; place-items: center; width: 52px; height: 52px; border: 0; border-radius: 50%;
+  background: var(--felt); box-shadow: 0 4px 12px rgb(90 25 60 / 0.35), inset 0 0 0 4px var(--felt), inset 0 0 0 6px var(--blush);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .button[data-playing='true'] svg { animation: sway 1.4s ease-in-out infinite alternate; }
+}
+@keyframes sway { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }

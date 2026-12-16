@@ -1,0 +1,9 @@
+.list { display: grid; gap: 16px; width: var(--col); margin: 22px auto 0; padding: 0; list-style: none; }
+.wish { padding: 20px 22px; border-radius: 20px; background: var(--felt); box-shadow: 0 6px 14px rgb(40 50 25 / 0.28); overflow-wrap: anywhere; }
+.wish:nth-child(3n + 2) { background: #fff3cf; }
+.wish:nth-child(3n) { background: #fde6ec; }
+.photo { position: relative; aspect-ratio: 4 / 3; margin-bottom: 14px; overflow: hidden; border-radius: 12px; background: #fbe3e8; }
+.photo img { object-fit: contain; }
+.message { white-space: pre-line; }
+.from { margin-top: 8px; font: 800 19px/1.3 var(--font-display), sans-serif; }
+.note { width: var(--col); margin: 22px auto 0; padding: 18px 22px; border-radius: 20px; background: var(--felt); text-align: center; }

@@ -1,0 +1,13 @@
+.page { min-height: 100svh; padding: 32px max(20px, calc(50% - 340px)) 60px; background: #fdf3f5; }
+.page h1 { margin-bottom: 24px; font-size: 34px; }
+.page h2 { margin: 34px 0 12px; font-size: 24px; text-align: left; }
+.page form { display: grid; gap: 12px; justify-items: start; }
+.totals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0; }
+.totals div { display: flex; flex-direction: column-reverse; padding: 14px; border-radius: 16px; background: var(--ink); color: #fff; }
+.totals dd { margin: 0; font: 800 36px/1.1 var(--font-display), sans-serif; font-variant-numeric: tabular-nums; }
+.list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.list li { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 16px; border-radius: 14px; background: #fff; overflow-wrap: anywhere; }
+.list p { white-space: pre-line; }
+.hint { margin: 24px 0; }
+.list form { flex: none; }
+.list + .hint, .list + form { margin-top: 28px; }

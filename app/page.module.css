@@ -1,0 +1,66 @@
+/* The page sinks from the top of the pink sky to the grass. Each section starts with the colour the last one ended on. */
+.hero { position: relative; height: 100svh; min-height: 560px; overflow: hidden; background: linear-gradient(#f497b1, #f9bccb); }
+.name { position: absolute; inset: 0 12px auto; display: grid; place-items: center; height: calc(var(--eye) - var(--face) * 0.7); padding-top: 12px; }
+.name h1 { font-size: min(17vw, 136vw / var(--letters), 11svh, 104px); line-height: 1.1; }
+.bloom { position: absolute; top: var(--eye); left: 50%; width: calc(var(--face) * 1.5); height: calc(var(--face) * 1.5); translate: -50% -50%; transition: scale 1.3s cubic-bezier(0.3, 0, 0.2, 1) 0.5s; }
+[data-gated='true'] .bloom { scale: 0.8; }
+.name, .facts { transition: opacity 0.6s 0.9s; }
+[data-gated='true'] :is(.name, .facts) { opacity: 0; }
+.petals { width: 100%; height: 100%; }
+.face { position: absolute; inset: 20%; overflow: hidden; border-radius: 50%; border: 5px solid var(--gold); background: var(--blush); box-shadow: inset 0 0 0 2px #fff; }
+.face img { object-fit: cover; }
+.facts { position: absolute; inset: calc(var(--eye) + var(--face) * 0.78) 16px auto; display: grid; justify-items: center; gap: 4px; text-align: center; font-size: 19px; font-weight: 700; line-height: 1.4; }
+.age { font: 800 clamp(34px, 10vw, 46px)/1.2 var(--font-display), sans-serif; }
+
+.cloud { position: absolute; width: min(46vw, 300px); height: auto; }
+.cloudA { top: 25svh; left: max(-18vw, -90px); }
+.cloudB { top: 33svh; right: max(-20vw, -100px); width: min(52vw, 330px); }
+.cloudC { bottom: 5svh; right: -4vw; width: min(38vw, 250px); }
+
+.heart { position: absolute; width: min(11vw, 58px); height: auto; }
+.heartA { top: calc(var(--eye) + var(--face) * 0.62); left: max(7vw, calc(50% - 330px)); rotate: -14deg; }
+.heartB { top: calc(var(--eye) - var(--face) * 0.8); right: max(6vw, calc(50% - 330px)); width: min(8vw, 42px); rotate: 12deg; }
+
+.section { position: relative; padding: 64px 0; }
+.high { background: linear-gradient(#f9bccb, #fac7d2); }
+.middle { background: linear-gradient(#fac7d2, #fbd3da); }
+.low { background: linear-gradient(#fbd3da, #fde3e0); }
+.horizon { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; padding-bottom: 0; overflow: hidden; background: linear-gradient(#fde3e0, var(--horizon) 55%); }
+
+.letter { text-align: center; }
+.letter h2 { margin-bottom: 18px; font-size: clamp(27px, 7.6vw, 36px); }
+.letter p + p { margin-top: 12px; }
+.letter .sign { margin-top: 22px; font: 800 28px/1.2 var(--font-display), sans-serif; }
+
+.ticket { padding-top: 52px; overflow: hidden; text-align: center; background: var(--alkhan) 0 0 / 30px 22px repeat-x, linear-gradient(var(--berry) 22px, var(--felt) 22px); }
+.ticket::before { top: 31px; }
+.ticket h2 { font-size: 24px; color: var(--berry); }
+.date { font: 800 clamp(32px, 10.4vw, 60px)/1.15 var(--font-display), sans-serif; white-space: nowrap; }
+.time, .address { font-size: 19px; }
+.venue { margin-top: 4px; font: 800 clamp(28px, 8vw, 38px)/1.2 var(--font-display), sans-serif; text-wrap: balance; }
+.address { margin-top: 6px; line-height: 1.45; text-wrap: balance; }
+.landmark { margin: 10px 0 22px; line-height: 1.45; text-wrap: balance; }
+.actions { display: grid; gap: 14px; }
+
+.land { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; margin-top: 10px; }
+.hills { grid-area: 1 / 1; width: max(100vw, 900px); max-width: none; height: auto; align-self: end; margin-bottom: -1px; }
+.ger { grid-area: 1 / 1; position: relative; align-self: end; width: min(62vw, 380px); height: auto; margin-bottom: max(5vw, 44px); }
+
+.grass { background: url('../public/art/grass.webp') 50% 0 / 512px; }
+.grass + .grass { padding-top: 0; }
+.flowerA { position: absolute; top: -58px; right: max(6vw, calc(50% - 250px)); width: 62px; height: auto; }
+.end { padding-bottom: calc(150px + env(safe-area-inset-bottom)); }
+.bye { font-size: min(12.5vw, 76px); }
+.flowers { display: flex; justify-content: center; align-items: end; gap: 18px; margin-top: 30px; }
+.flowers img { width: 64px; height: auto; }
+.flowers img:nth-child(2) { width: 88px; }
+.flowers img:last-child { scale: -1 1; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .cloud { animation: drift 11s ease-in-out infinite alternate; }
+  .cloudB { animation-duration: 14s; animation-direction: alternate-reverse; }
+  .cloudC { animation-duration: 9s; }
+  .heart { animation: beat 1.8s ease-in-out infinite alternate; }
+}
+@keyframes beat { to { transform: scale(1.12); } }
+@keyframes drift { from { transform: translateX(-9px); } to { transform: translateX(13px); } }

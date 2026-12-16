@@ -1,0 +1,20 @@
+.gate { position: fixed; inset: 0; z-index: 50; overflow: hidden; padding: 0; border: 0; background: none; }
+.gate:focus-visible { outline: none; }
+.gate:focus-visible .patch { outline: 4px solid var(--ink); outline-offset: 4px; }
+.ring { position: absolute; top: var(--eye); left: 50%; width: var(--toono); height: var(--toono); margin: calc(var(--toono) / -2) 0 0 calc(var(--toono) / -2); will-change: transform; }
+.ring img { width: 100%; height: 100%; max-width: none; }
+.sway { display: block; transform: scale(1.04); }
+.patch {
+  position: absolute; left: 50%; top: min(var(--eye) + var(--toono) * 0.235, 100svh - 190px); translate: -50% 0;
+  display: grid; gap: 6px; width: min(100vw - 48px, 440px); padding: 40px 22px 22px; border-radius: 24px; overflow: hidden;
+  background: var(--alkhan) 0 0 / 30px 22px repeat-x, linear-gradient(var(--berry) 22px, var(--felt) 22px);
+  box-shadow: 0 12px 26px rgb(90 25 60 / 0.4), 0 2px 4px rgb(90 25 60 / 0.25);
+}
+.title { font: 800 clamp(26px, 7.4vw, 34px)/1.15 var(--font-display), sans-serif; text-wrap: balance; }
+.hint { font-size: 16px; line-height: 1.4; }
+@media (prefers-reduced-motion: no-preference) {
+  .sway { animation: sway 6s ease-in-out infinite alternate; }
+  .hint { animation: breathe 2.2s ease-in-out infinite alternate; }
+}
+@keyframes sway { from { transform: scale(1.04) rotate(-1.6deg); } to { transform: scale(1.04) rotate(1.6deg); } }
+@keyframes breathe { from { opacity: 1; } to { opacity: 0.6; } }

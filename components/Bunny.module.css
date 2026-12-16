@@ -1,0 +1,13 @@
+.bunny { position: fixed; left: 0; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 40; width: 84px; aspect-ratio: 440 / 490; pointer-events: none; visibility: hidden; filter: drop-shadow(0 4px 3px rgb(90 25 60 / 0.3)); }
+.turn, .hop { position: absolute; inset: 0; }
+.hop { transform-origin: 50% 100%; }
+.hop img { width: 100%; height: auto; }
+.hop .body { position: absolute; left: 0; bottom: 0; }
+.ear, .bow, .foot, .paw { position: absolute; }
+.ear { left: 58%; top: 2%; width: 19%; rotate: -14deg; transform-origin: 50% 95%; }
+.ear.far { left: 68%; rotate: 8deg; }
+.bow { left: 58%; top: 27%; width: 25%; rotate: -10deg; }
+.foot { left: 19%; bottom: 0; width: 37%; transform-origin: 25% 60%; }
+.paw { left: 60%; bottom: 0; width: 15%; transform-origin: 50% 15%; }
+.paw.far { left: 70%; }
+.far { filter: brightness(0.88); }

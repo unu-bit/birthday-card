@@ -1,0 +1,7 @@
+.clip { width: var(--col); margin: 30px auto 0; padding: 12px; border-radius: 24px; background: var(--felt); box-shadow: 0 10px 24px rgb(90 25 60 / 0.22), 0 2px 4px rgb(90 25 60 / 0.14); }
+.frame { position: relative; width: min(100%, 78svh * var(--ratio)); aspect-ratio: var(--ratio); margin-inline: auto; overflow: hidden; border-radius: 14px; background: var(--blush); }
+.frame video { width: 100%; height: 100%; object-fit: cover; }
+.play { position: absolute; inset: 0; margin: auto; display: grid; place-items: center; width: 78px; height: 78px; border: 0; border-radius: 50%; background: var(--berry-deep); color: #fff; box-shadow: 0 6px 16px rgb(90 25 60 / 0.4); }
+.caption { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 52px; padding: 14px 8px 8px; }
+.caption span { font: 800 21px/1.25 var(--font-display), sans-serif; }
+.caption button { flex: none; min-height: 46px; padding: 8px 18px; }

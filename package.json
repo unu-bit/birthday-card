@@ -1,0 +1,38 @@
+{
+  "name": "happy-birthday-card",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "art": "node scripts/art.mjs",
+    "media": "node scripts/media.mjs",
+    "db:setup": "node --env-file-if-exists=.env.local scripts/db.mjs"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@vercel/blob": "^2.9.0",
+    "@vercel/functions": "^4.0.1",
+    "gsap": "^3.15.1",
+    "next": "16.5.1",
+    "pg": "^8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "sharp": "^0.35.6",
+    "typescript": "^5"
+  },
+  "packageManager": "pnpm@12.6.0"
+}

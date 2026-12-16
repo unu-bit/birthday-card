@@ -1,0 +1,81 @@
+{
+  "portrait": {
+    "id": "portrait",
+    "src": "/media/portrait-d7a88eb6dc.webp",
+    "width": 1000,
+    "height": 1000
+  },
+  "photos": [
+    {
+      "id": "01",
+      "src": "/media/01-dc36ccb8ea.webp",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "02",
+      "src": "/media/02-30ecdd6155.webp",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "03",
+      "src": "/media/03-94a6435f81.webp",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "04",
+      "src": "/media/04-7e40f64b84.webp",
+      "width": 1050,
+      "height": 1400
+    },
+    {
+      "id": "05",
+      "src": "/media/05-f259e02238.webp",
+      "width": 1050,
+      "height": 1400
+    },
+    {
+      "id": "06",
+      "src": "/media/06-fb4459af70.webp",
+      "width": 1050,
+      "height": 1400
+    },
+    {
+      "id": "07",
+      "src": "/media/07-f61ebfe0f8.webp",
+      "width": 1050,
+      "height": 1400
+    },
+    {
+      "id": "08",
+      "src": "/media/08-a89044ad86.webp",
+      "width": 1050,
+      "height": 1400
+    },
+    {
+      "id": "09",
+      "src": "/media/09-ca9c415799.webp",
+      "width": 1050,
+      "height": 1400
+    },
+    {
+      "id": "10",
+      "src": "/media/10-d018858216.webp",
+      "width": 1050,
+      "height": 1400
+    }
+  ],
+  "videos": [
+    {
+      "id": "01",
+      "src": "/media/01-679496202a.mp4",
+      "poster": "/media/01-679496202a.webp",
+      "width": 576,
+      "height": 1024,
+      "audio": true
+    }
+  ],
+  "music": "/media/sample-music-a3aa7001b8.m4a"
+}

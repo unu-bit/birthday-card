@@ -1,0 +1,73 @@
+:root {
+  --ink: #4d1f3c;
+  --felt: #fffaf6;
+  --rose: #d94f80;
+  --berry: #a8326a;
+  --berry-deep: #b02a5c;
+  --blush: #f8c6d3;
+  --gold: #f3bf4f;
+  --meadow: #94b27f;
+  --horizon: #fff3dd;
+  --col: min(100vw - 40px, 520px);
+
+  /* The gate and the hero share one centre, so the flower already sits in the toono before it opens. */
+  --eye: 42svh;
+  --toono: max(118svh, 112vw);
+  --hole: calc(var(--toono) * 0.3);
+  --face: min(calc(var(--hole) * 0.8), 33svh);
+
+  /* Alkhan khee, the hammer border */
+  --alkhan: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='22' viewBox='0 0 30 22'%3E%3Cpath d='M3 22V4h22v12H11v-6h7' fill='none' stroke='%23fff' stroke-width='2.600'/%3E%3C/svg%3E");
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-text-size-adjust: 100%; background: var(--meadow); }
+html:has([data-gated='true']) { overflow: hidden; }
+body { font: 400 17px/1.6 var(--font-body), system-ui, sans-serif; color: var(--ink); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+img, video { display: block; max-width: 100%; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button, a, label { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--font-display), system-ui, sans-serif; font-weight: 800; line-height: 1.15; text-wrap: balance; }
+h2 { font-size: clamp(32px, 9vw, 44px); text-align: center; }
+p { text-wrap: pretty; }
+
+.card {
+  position: relative;
+  width: var(--col);
+  margin-inline: auto;
+  padding: 34px 26px;
+  border-radius: 26px;
+  background: var(--felt);
+  box-shadow: 0 10px 24px rgb(90 25 60 / 0.2), 0 2px 4px rgb(90 25 60 / 0.16);
+}
+.card::before { content: ''; position: absolute; inset: 9px; border: 2px dashed var(--blush); border-radius: 18px; pointer-events: none; }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 52px; padding: 12px 24px; border: 0; border-radius: 16px;
+  background: var(--berry-deep); color: #fff; font-weight: 700; text-decoration: none;
+  box-shadow: 0 4px 0 #781a3e; transition: transform 0.12s, box-shadow 0.12s;
+}
+.button:active { transform: translateY(3px); box-shadow: 0 1px 0 #781a3e; }
+.button:disabled { opacity: 0.65; cursor: progress; }
+.button.quiet { background: #fde6ec; color: var(--ink); box-shadow: 0 4px 0 #eebccb; }
+.button.quiet:active { box-shadow: 0 1px 0 #eebccb; }
+
+.field { display: grid; gap: 6px; text-align: left; font-weight: 700; }
+.field input, .field textarea {
+  width: 100%; min-height: 52px; padding: 12px 14px; border: 2px solid #bd7f96; border-radius: 14px; background: #fff;
+  font-weight: 400; font-size: 17px;
+}
+.field textarea { min-height: 120px; resize: vertical; line-height: 1.5; }
+.field :focus-visible { outline: 3px solid var(--berry); outline-offset: 0; border-color: var(--berry); }
+.field [aria-invalid='true'] { border-color: var(--berry-deep); }
+.error { color: #a3194a; font-weight: 700; font-size: 15px; line-height: 1.4; }
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .rise { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+  }
+}
+@keyframes rise { from { opacity: 0.2; transform: translateY(46px) rotate(-1.2deg); } }

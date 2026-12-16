@@ -1,0 +1,7 @@
+.row { display: flex; flex-wrap: wrap; justify-content: center; column-gap: 0.32em; }
+.plain { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.word { display: inline-flex; filter: drop-shadow(0 3px 2px rgb(90 25 60 / 0.35)); }
+.letter { color: var(--rose); -webkit-text-stroke: 0.17em #fff; paint-order: stroke fill; transform: rotate(-4deg); margin-inline: 0.015em; }
+.letter:nth-child(4n + 2) { color: var(--berry); transform: rotate(3deg) translateY(0.04em); }
+.letter:nth-child(4n + 3) { color: #dc9a1c; transform: rotate(-2deg) translateY(-0.03em); }
+.letter:nth-child(4n) { color: #5f9254; transform: rotate(5deg); }
